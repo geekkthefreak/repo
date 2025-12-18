@@ -1,2 +1,3 @@
-# repo
-Lea
+# Repo
+Learning Github
+Lets goo!!
