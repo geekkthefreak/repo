@@ -1,0 +1,10 @@
+div{color:blue;text-align:center;width:800px;border-bottom:maroon outset thin;border-left:maroon outset thin;border-top:maroon outset thin;border-right:maroon outset thin;color:blue;text-shadow: 2px 2px red;}
+
+h1{background-image:url("fire.jpg");color:black;text-decoration:underline;text-transform:uppercase;word-spacing:2;letter-spacing:7;
+text-align:center}
+
+li{text-transform:uppercase;color:maroon;list-style-image:url("gun.png")}
+
+p{font-family:algerian;font-style:italic;font-size:medium;font-weight:ligher;color:magenta;text-transform:uppercase}
+
+h3{background-color:lime;border-bottom:outset left gray;border-left:outset left gray;border-right:outset left gray;border-top:outset left gray;color:blue;font-family:arial;position:absolute}
